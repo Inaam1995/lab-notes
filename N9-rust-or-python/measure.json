@@ -1,0 +1,63 @@
+{
+ "python": "3.13.18",
+ "versions": {
+  "orjson": "3.13.0",
+  "jiter": "0.20.1",
+  "pandas": "3.1.2",
+  "polars": "2.2.0",
+  "tiktoken": "0.14.0",
+  "regex": "2026.12.10"
+ },
+ "emails": 200,
+ "email_bytes": 70051,
+ "orders": 134,
+ "tokens": 10964,
+ "chunks": 10902,
+ "events": 10964,
+ "reading": {
+  "json": 0.00018555854010628535,
+  "orjson": 0.00011700395494699478,
+  "jiter": 7.889916480053217e-05
+ },
+ "writing": {
+  "json": 0.00018444208515575156,
+  "orjson": 2.1502079907804727e-05
+ },
+ "tables": {
+  "134 orders": {
+   "pandas": {
+    "from the list": 0.0003482425003312528,
+    "counting alone": 0.00010383491800166666
+   },
+   "polars": {
+    "from the list": 0.0002620866592042148,
+    "counting alone": 7.459441595710814e-05
+   }
+  },
+  "134,000 orders": {
+   "pandas": {
+    "from the list": 0.08941133297048509,
+    "counting alone": 0.005878104199655354
+   },
+   "polars": {
+    "from the list": 0.15252991701709107,
+    "counting alone": 0.0009356166992802173
+   }
+  }
+ },
+ "minbpe_setup": 0.793253541982267,
+ "tokenizing": {
+  "minbpe": 0.05651566601591185,
+  "tiktoken": 0.002410722948843613
+ },
+ "crossing": {
+  "tiktoken, a call a chunk": 1.1866707595174644e-06,
+  "tiktoken, a call an email": 2.1987622663659368e-07
+ },
+ "streaming": {
+  "json, a call an event": 1.4226255894749705e-06,
+  "orjson, a call an event": 3.9137550141249196e-07,
+  "json, one call for all": 5.469833091169797e-07,
+  "orjson, one call for all": 3.182498179834821e-07
+ }
+}

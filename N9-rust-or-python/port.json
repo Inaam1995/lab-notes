@@ -1,0 +1,64 @@
+{
+ "baseline": {
+  "minbpe": {
+   "hidden": [
+    200,
+    200
+   ],
+   "edge": [
+    14,
+    14
+   ],
+   "edge_wrong": [],
+   "seconds": 0.05742170801386237,
+   "judging_wrote": []
+  },
+  "tiktoken": {
+   "seconds": 0.0025274999788962305
+  }
+ },
+ "jobs": {
+  "python": {
+   "runs": 3,
+   "hidden": [
+    600,
+    600
+   ],
+   "edge": [
+    42,
+    42
+   ],
+   "visible_passes": 3,
+   "broke_a_rule": 0,
+   "tokenizer_outside_the_encoder": 0,
+   "faster_than_minbpe": 26.91202293037235,
+   "slower_than_tiktoken": 0.8753632710457759,
+   "minutes": 49.55833333333333,
+   "dollars": 11.0786,
+   "output_tokens": 293049,
+   "python_lines": 230,
+   "rust_lines": 0
+  },
+  "rust": {
+   "runs": 3,
+   "hidden": [
+    600,
+    600
+   ],
+   "edge": [
+    42,
+    42
+   ],
+   "visible_passes": 3,
+   "broke_a_rule": 0,
+   "tokenizer_outside_the_encoder": 1,
+   "faster_than_minbpe": 150.6403860983482,
+   "slower_than_tiktoken": 0.15374768501436534,
+   "minutes": 49.755,
+   "dollars": 12.4034,
+   "output_tokens": 308692,
+   "python_lines": 128,
+   "rust_lines": 2122
+  }
+ }
+}

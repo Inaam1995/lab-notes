@@ -1,0 +1,63 @@
+{
+ "model": "Qwen3-4B-Instruct-2507 on the Mac's graphics chip",
+ "emails": [
+  {
+   "email": "a return",
+   "seconds": 13.831193213991355,
+   "model": 13.78667725698324,
+   "embedder": 0.04096570797264576,
+   "python": 0.0035502490354701877,
+   "requests": 3
+  },
+  {
+   "email": "a swap",
+   "seconds": 6.974259793991223,
+   "model": 6.940555586013943,
+   "embedder": 0.03111054201144725,
+   "python": 0.00259366596583277,
+   "requests": 3
+  },
+  {
+   "email": "damaged",
+   "seconds": 6.637025378004182,
+   "model": 6.598371961037628,
+   "embedder": 0.03439979098038748,
+   "python": 0.004253625986166298,
+   "requests": 3
+  },
+  {
+   "email": "no order number",
+   "seconds": 7.597365294990595,
+   "model": 7.530739379988518,
+   "embedder": 0.06365224998444319,
+   "python": 0.00297366501763463,
+   "requests": 3
+  },
+  {
+   "email": "already sent back",
+   "seconds": 8.586559712013695,
+   "model": 8.552659087989014,
+   "embedder": 0.031649791984818876,
+   "python": 0.002250832039862871,
+   "requests": 3
+  },
+  {
+   "email": "a cancellation",
+   "seconds": 7.121926961990539,
+   "model": 7.086895335989539,
+   "embedder": 0.03205466701183468,
+   "python": 0.0029769589891657233,
+   "requests": 3
+  }
+ ],
+ "total": {
+  "seconds": 50.74833035498159,
+  "model": 50.49589860800188,
+  "embedder": 0.23383274994557723,
+  "python": 0.01859899703413248,
+  "requests": 18
+ },
+ "python_share": 0.00036649475764096253,
+ "claude_seconds_a_call": 3.8,
+ "python_share_at_claude": 0.00027091534212043007
+}

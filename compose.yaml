@@ -1,0 +1,16 @@
+# Runs the code of every video in Docker, so nothing else needs installing.
+#   docker compose run --rm rust python N9-rust-or-python/measure.py
+# Each container has a ceiling on the CPU and memory it may use.
+services:
+  # Python with Rust and the Rust-backed packages in it, for episode 1. The folder of this repository
+  # is mounted at /app/examples, so a program saves what it finds beside itself, as the video reads it.
+  rust:
+    build: {context: ., target: rust}
+    volumes:
+      - .:/app/examples
+    environment:
+      # Your Claude sign-in, from .env (README.md). ANTHROPIC_API_KEY stays out of this list:
+      # Claude Code would use a key in preference to the sign-in, and bill it.
+      CLAUDE_CODE_OAUTH_TOKEN: ${CLAUDE_CODE_OAUTH_TOKEN:-}
+    cpus: 2
+    mem_limit: 2g

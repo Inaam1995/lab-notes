@@ -1,0 +1,18 @@
+{
+ "minbpe": {
+  "hidden": [
+   200,
+   200
+  ],
+  "edge": [
+   14,
+   14
+  ],
+  "edge_wrong": [],
+  "seconds": 0.05742170801386237,
+  "judging_wrote": []
+ },
+ "tiktoken": {
+  "seconds": 0.0025274999788962305
+ }
+}

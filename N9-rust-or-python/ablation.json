@@ -1,0 +1,51 @@
+{
+ "rounds": 5,
+ "versions": {
+  "python": "3.13.18",
+  "regex": "2026.12.10",
+  "tiktoken": "0.14.0"
+ },
+ "chunks": 10902,
+ "whole_token_chunks": 10840,
+ "seconds": {
+  "minbpe": 0.056854084017686546,
+  "minbpe, lookup only": 0.0047188749886117876,
+  "python 1": 0.0021775829955004156,
+  "python 1, no cache": 0.0023289170349016786,
+  "python 1, regex split": 0.003483541018795222,
+  "python 2": 0.002158542047254741,
+  "python 2, no cache": 0.0023464589612558484,
+  "python 2, regex split": 0.0034652079921215773,
+  "python 3": 0.0020532080088742077,
+  "python 3, no cache": 0.0022120000212453306,
+  "python 3, regex split": 0.0033786669955588877,
+  "tiktoken": 0.00244191603269428
+ },
+ "right": {
+  "minbpe": 200,
+  "minbpe, lookup only": 200,
+  "python 1": 200,
+  "python 1, no cache": 200,
+  "python 1, regex split": 200,
+  "python 2": 200,
+  "python 2, no cache": 200,
+  "python 2, regex split": 200,
+  "python 3": 200,
+  "python 3, no cache": 200,
+  "python 3, regex split": 200
+ },
+ "split_seconds": {
+  "python 1": {
+   "regex": 0.0024763750261627138,
+   "re": 0.0010997919598594308
+  },
+  "python 2": {
+   "regex": 0.0024879159755073488,
+   "re": 0.0010884999646805227
+  },
+  "python 3": {
+   "regex": 0.002498249989002943,
+   "re": 0.0011972080101259053
+  }
+ }
+}
